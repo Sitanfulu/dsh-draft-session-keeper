@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Draft session keeper",
+    "description": "Keeps new sessions with unsent drafts reachable after you switch sessions. Use New draft session below the New session button to open as many blank sessions as you need; every draft session stays listed with a one-line preview, and selecting one returns to its draft. Built-in New session actions (top button, workspace +, Ctrl+N) also open a fresh blank session instead of reusing a blank that still holds an unsent draft; empty blanks are reused as before. Each draft row has a delete control (trash icon, then Confirm delete) that clears that draft's text and attachments and removes its saved draft. An entry also disappears once the session is sent or its draft is cleared. Drafts stay in this browser's local storage; nothing is sent automatically."
+  }
+}
