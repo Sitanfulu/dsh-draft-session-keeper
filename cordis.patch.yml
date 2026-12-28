@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-draft-session-keeper
+      name: 'dsh-draft-session-keeper'
+      config: {}
